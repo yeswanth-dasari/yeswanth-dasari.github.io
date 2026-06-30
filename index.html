@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yeswanth Dasari — DevOps Engineer</title>
+<style>
+  :root {
+    --paper: #F7F4EC;
+    --ink: #1E2421;
+    --teal: #1F4B43;
+    --teal-bright: #2F7A6C;
+    --rule: #D8D2C2;
+    --muted: #6E6A5C;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .label {
+    font-family: 'Courier New', monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.72rem;
+    color: var(--muted);
+  }
+
+  a { color: var(--teal); text-decoration: none; border-bottom: 1px solid currentColor; }
+  a:hover { color: var(--teal-bright); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--teal-bright); outline-offset: 3px; }
+
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 1.5rem; }
+
+  header.hero { padding: 5rem 0 3.5rem; border-bottom: 1px solid var(--rule); }
+  .hero .label { margin-bottom: 1rem; }
+  .hero h1 {
+    font-size: clamp(2.4rem, 6vw, 3.6rem);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin-bottom: 0.6rem;
+  }
+  .hero .tagline { font-size: 1.15rem; color: var(--muted); max-width: 54ch; }
+  .hero nav {
+    display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 2rem;
+    font-family: 'Courier New', monospace; font-size: 0.85rem;
+  }
+  .hero nav a { border-bottom: none; }
+
+  section { padding: 3.5rem 0; border-bottom: 1px solid var(--rule); }
+  section:last-of-type { border-bottom: none; }
+  section h2 {
+    font-family: 'Courier New', monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 1.6rem;
+  }
+
+  #about p { max-width: 62ch; font-size: 1.05rem; }
+
+  .entry {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 1.2rem;
+    padding: 1.6rem 0;
+    border-top: 1px dashed var(--rule);
+  }
+  .entry:first-of-type { border-top: none; }
+  .entry .when { font-family: 'Courier New', monospace; font-size: 0.76rem; color: var(--muted); padding-top: 0.2rem; }
+  .entry h3 { font-size: 1.2rem; margin-bottom: 0.1rem; }
+  .entry .role { font-family: 'Courier New', monospace; font-size: 0.78rem; color: var(--teal); margin-bottom: 0.2rem; display: block; }
+  .entry .client { font-size: 0.92rem; color: var(--muted); margin-bottom: 0.6rem; font-style: italic; }
+  .entry ul { color: var(--muted); margin: 0 0 0.5rem 1.1rem; max-width: 58ch; }
+  .entry ul li { margin-bottom: 0.3rem; }
+  .entry .links { font-family: 'Courier New', monospace; font-size: 0.8rem; }
+  .entry .links a { margin-right: 1rem; }
+
+  .skill-group { margin-bottom: 1.3rem; }
+  .skill-group .label { display: block; margin-bottom: 0.5rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .tags span {
+    font-family: 'Courier New', monospace;
+    font-size: 0.76rem;
+    padding: 0.32rem 0.65rem;
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    color: var(--ink);
+  }
+
+  .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.3rem; padding: 0.7rem 0; border-top: 1px dashed var(--rule); }
+  .row:first-of-type { border-top: none; }
+  .row .name { font-weight: 600; }
+  .row .meta { font-family: 'Courier New', monospace; font-size: 0.78rem; color: var(--muted); }
+
+  #contact .channels { display: flex; flex-direction: column; gap: 0.6rem; font-size: 1.05rem; }
+
+  footer { padding: 2.5rem 0 4rem; font-family: 'Courier New', monospace; font-size: 0.75rem; color: var(--muted); }
+
+  @media (max-width: 560px) {
+    .entry { grid-template-columns: 1fr; gap: 0.3rem; }
+    .hero nav { gap: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="hero">
+    <p class="label">Portfolio — Hyderabad, India</p>
+    <h1>Yeswanth Dasari</h1>
+    <p class="tagline">Junior DevOps Engineer — Cloud & CI/CD. 2.9 years automating deployments, managing Kubernetes clusters, and provisioning AWS infrastructure as code.</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      I'm a Junior DevOps Engineer with 2.9 years of experience at Tata Consultancy Services (TCS), with
+      hands-on expertise in CI/CD automation, Docker containerization, Kubernetes (EKS/Minikube), and AWS
+      cloud infrastructure. I work with Terraform for Infrastructure as Code, Git-based workflows, and
+      deployment automation. During a recent career break, I used the time to deepen my DevOps skills through
+      hands-on projects built to mirror real production environments.
+    </p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="entry">
+      <div class="when">Mar 2023 –<br>Feb 2025</div>
+      <div>
+        <h3>Tata Consultancy Services (TCS)</h3>
+        <span class="role">ASE Trainee — DevOps / Cloud Operations, Hyderabad</span>
+        <span class="client">Client Project: Nokia Solutions and Networks Pvt Ltd</span>
+        <ul>
+          <li>Deployed, scaled, and managed containerized applications on Kubernetes using Pods, Deployments, Services, Secrets, Namespaces, and ConfigMaps</li>
+          <li>Managed rolling updates and rollbacks for containerized applications via kubectl</li>
+          <li>Monitored cluster health and troubleshot pod/node issues using kubectl logs and describe</li>
+          <li>Built and deployed full-stack applications with Docker and Docker Compose, creating optimized multistage images for Java/Spring Boot, Python, React, and Node.js</li>
+          <li>Managed container registries (Docker Hub and ECR) and streamlined CI/CD pipelines</li>
+          <li>Developed and maintained Terraform scripts to provision and manage AWS infrastructure consistently across environments</li>
+          <li>Built Jenkins CI/CD pipelines for automated build, test, and deployment of microservices to Kubernetes (EKS, AKS)</li>
+          <li>Worked across AWS services including EC2, S3, VPC, RDS, ELB, Autoscaling, EKS, ECR, CloudWatch, and Lambda</li>
+          <li>Implemented centralized logging and monitoring using Prometheus, Grafana, and Loki, with dashboards for logs, performance, and system health</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Oct 2022 –<br>Feb 2023</div>
+      <div>
+        <h3>Tata Consultancy Services (TCS)</h3>
+        <span class="role">ASE Trainee — DevOps / Cloud Operations, Hyderabad</span>
+        <span class="client">Client Project: Internal CI/CD Pipeline Standardisation</span>
+        <ul>
+          <li>Supported Jenkins-based CI/CD pipelines integrated with Git, reducing manual deployment effort by 15%</li>
+          <li>Dockerized applications and maintained Dockerfiles for consistent deployments across environments</li>
+          <li>Deployed and managed containerized applications on Kubernetes (EKS and Minikube) using YAML manifests</li>
+          <li>Worked with AWS services (EC2, VPC, IAM, S3, CloudWatch) for hosting, networking, and monitoring</li>
+          <li>Assisted in provisioning AWS infrastructure with Terraform, building reusable configurations</li>
+          <li>Monitored applications and infrastructure with CloudWatch and Grafana, reducing incident response time by approximately 10–15%</li>
+          <li>Collaborated with development and QA teams to troubleshoot deployment and Linux-based issues</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="entry">
+      <div class="when">DevOps<br>Project</div>
+      <div>
+        <h3>End-to-End CI/CD Pipeline for Containerized Application</h3>
+        <ul>
+          <li>Built a Jenkins pipeline triggered via GitHub webhooks</li>
+          <li>Automated Docker image builds and pushed images to Docker Hub</li>
+          <li>Deployed applications to AWS EC2 / Kubernetes (Minikube/EKS)</li>
+          <li>Implemented rolling updates and rollback strategies</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">DevOps<br>Project</div>
+      <div>
+        <h3>AWS Infrastructure Automation using Terraform</h3>
+        <ul>
+          <li>Designed Terraform modules to provision VPC, EC2, subnets, security groups, and IAM roles</li>
+          <li>Configured S3 backend and remote state management</li>
+          <li>Integrated Terraform with Jenkins for Infrastructure-as-Code deployments</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill-group">
+      <span class="label">Cloud</span>
+      <div class="tags">
+        <span>AWS EC2</span><span>VPC</span><span>S3</span><span>IAM</span><span>CloudWatch</span><span>ELB</span><span>ASG</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <span class="label">CI/CD</span>
+      <div class="tags">
+        <span>Jenkins</span><span>GitHub Actions</span><span>AWS CodePipeline</span><span>Cloud Build</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <span class="label">Containers & Orchestration</span>
+      <div class="tags">
+        <span>Docker</span><span>Kubernetes (EKS)</span><span>Minikube</span><span>Helm</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <span class="label">Infrastructure as Code</span>
+      <div class="tags">
+        <span>Terraform</span><span>CloudFormation</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <span class="label">Monitoring & Logging</span>
+      <div class="tags">
+        <span>CloudWatch</span><span>Grafana</span><span>Datadog</span><span>Prometheus</span><span>Loki</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <span class="label">Other</span>
+      <div class="tags">
+        <span>Git</span><span>GitHub</span><span>Bash</span><span>Shell</span><span>Python</span>
+        <span>Nginx</span><span>Apache</span><span>Trivy</span><span>SonarQube</span>
+        <span>Linux</span><span>YAML</span><span>Kubectl</span><span>AWS CLI</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education & Certifications</h2>
+
+    <div class="row">
+      <span class="name">Bachelor of Engineering, Computer Science — Vignan University</span>
+      <span class="meta">2018 – 2022, Guntur, India</span>
+    </div>
+    <div class="row">
+      <span class="name">AWS Certified Cloud Practitioner</span>
+      <span class="meta">2023 · ID: 4D1Q8P8C0FF41DK9</span>
+    </div>
+    <div class="row">
+      <span class="name">Terraform Associate & Kubernetes CKA</span>
+      <span class="meta">In progress, 2025</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="channels">
+      <a href="mailto:yeswanth.dasari07@gmail.com">yeswanth.dasari07@gmail.com</a>
+      <a href="tel:+918686234405">+91-8686234405</a>
+      <a href="https://linkedin.com/in/yeswanth-dasari-devops" target="_blank" rel="noopener">linkedin.com/in/yeswanth-dasari-devops</a>
+    </div>
+  </section>
+
+  <footer>
+    Built with care — last updated 2026.
+  </footer>
+
+</div>
+
+</body>
+</html>
